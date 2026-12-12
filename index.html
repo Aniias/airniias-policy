@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self';" />
+  <title>Privacy Policy — AIRNIIAS</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      margin: 0;
+      padding: 32px 18px;
+      line-height: 1.75;
+    }
+    .card {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #1e293b;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: 28px 30px;
+    }
+    h1, h2 { color: #f8fafc; margin-top: 1.3em; }
+    h1 { margin-top: 0; }
+    a { color: #38bdf8; }
+    code { background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Privacy Policy — AIRNIIAS</h1>
+    <p><strong>Effective Date:</strong> December 2026 &nbsp;•&nbsp; <strong>Version:</strong> 4.0.0</p>
+    <p><strong>Developer:</strong> Aniias Studio (Package ID: <code>com.aniias.skycontroller</code>)</p>
+    <p><strong>AIRNIIAS</strong> is built with player privacy, transparency, and Google Play compliance first. This policy explains what data is processed when you play on Android (Google Play) or the web.</p>
+
+    <h2>1. Local Game Data (Stored on Your Device)</h2>
+    <ul>
+      <li>Your pilot nickname, selected pilot avatar, unlocked pilot roster, high scores, career score, stage progress, rescue medals, Sky Coins, Life Shields, menu theme, and audio/vibration settings are stored <strong>locally on your device</strong> using browser/WebView storage (<code>localStorage</code>).</li>
+      <li>You can play AIRNIIAS offline without creating an account.</li>
+    </ul>
+
+    <h2>2. Optional Google Sign-In &amp; Global Ranking (Firebase)</h2>
+    <ul>
+      <li>If you voluntarily choose to sign in with your <strong>Google (Gmail) account</strong> inside the <em>Ranks</em> screen to join the always-online global leaderboard, we receive your Firebase User ID (UID) and Google email address strictly to authenticate your account and sync your score across devices.</li>
+      <li>Your full email address is stored privately in an owner-only cloud record (<code>users/{uid}</code>) protected by strict Firestore Security Rules and is <strong>never exposed publicly</strong>. Public leaderboard entries display only your chosen Pilot Nickname, Region Flag, Score, and Saved count (plus an optional masked preview such as <code>pi***@gmail.com</code> visible only to you).</li>
+      <li>All traffic is encrypted in transit via HTTPS/TLS. We never sell or rent your email address or personal data to third parties.</li>
+    </ul>
+
+    <h2>3. Optional Rewarded Ads (Google AdMob)</h2>
+    <ul>
+      <li>In the Android (Google Play) edition, players may optionally choose to watch a <strong>Rewarded Video Ad</strong> to revive with +1 Life or earn free Sky Coins / Life Shields.</li>
+      <li>Ads are served by <strong>Google AdMob</strong>. Depending on your choice in our one-time Privacy &amp; Safety Notice, Google AdMob may process limited device identifiers (such as Advertising ID, approximate region, and ad engagement) in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+      <li>You may choose <strong>Non-Personalized Ads</strong> during first launch or purchase <strong>Ad-Free Pro</strong> to disable ads permanently.</li>
+    </ul>
+
+    <h2>4. Optional In-App Purchases (Google Play Billing)</h2>
+    <ul>
+      <li>Optional Sky Coin packs, Life Shields, and Ad-Free Pro are processed securely by <strong>Google Play Billing</strong>. We never access, process, or store your payment card or billing information.</li>
+    </ul>
+
+    <h2>5. Age, Children &amp; Family Safety</h2>
+    <ul>
+      <li>On first launch we ask for your <strong>birth year only</strong> (never your full date of birth). It is locked after you pick it.</li>
+      <li>Everyone can play, earn coins and buy packs through Google Play (Google Play's own parental controls apply to purchases by minors).</li>
+      <li><strong>Pilot Chat and gifts between players are only for players 18 and older.</strong> They are never unlocked for younger players, even after a purchase. This is also enforced on our servers.</li>
+      <li>We only ask for an email from players who are 13 or older, and it is optional. Players under 18 only see non-personalized ads.</li>
+      <li>Sharing cards to social apps is not offered to players under 13.</li>
+      <li>If you believe a child gave us personal information, contact us below and we will delete it.</li>
+    </ul>
+
+    <h2>6. Secure Cloud Save, Chat History &amp; Retention</h2>
+    <ul>
+      <li>When you sign in with Google, your game progress (profile settings, stages, run history, coins, unlocks and purchase records) is backed up to an owner-only cloud record (<code>saves/{uid}</code>) in Google Firebase. Only you can read it.</li>
+      <li>Your email is not included in the cloud save. A one-way hash of it is used to enforce chat bans.</li>
+      <li>Cloud saves and chat messages are kept for <strong>up to 3 years</strong> after your last activity and are then deleted automatically.</li>
+      <li>Chat is text and emoji only. Links are blocked. Players can block and report; repeated reports lead to a permanent chat ban.</li>
+    </ul>
+
+    <h2>7. Account &amp; Data Deletion (Google Play Requirement)</h2>
+    <ul>
+      <li><strong>Local Device Data:</strong> Open <strong>Settings → Reset</strong> inside the game, or uninstall AIRNIIAS.</li>
+      <li><strong>Cloud Data:</strong> Open <strong>Settings → Delete Cloud Data</strong> while signed in. This deletes your cloud save, leaderboard entry and private profile immediately.</li>
+      <li>You can also ask for deletion through the contact link below without signing in. Please do not post your email publicly; share only your pilot name or UID. We delete all cloud records within 7 days.</li>
+    </ul>
+
+    <h2>8. Contact</h2>
+    <p>Developer support &amp; privacy inquiries: <a href="mailto:theaniastudio@gmail.com">theaniastudio@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
