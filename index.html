@@ -31,7 +31,7 @@
 <body>
   <main class="card">
     <h1>Privacy Policy — AIRNIIAS</h1>
-    <p><strong>Effective Date:</strong> December 2026 &nbsp;•&nbsp; <strong>Version:</strong> 4.0.0</p>
+    <p><strong>Effective Date:</strong> December 2026 &nbsp;•&nbsp; <strong>Version:</strong> 6.1.1</p>
     <p><strong>Developer:</strong> Aniias Studio (Package ID: <code>com.aniias.skycontroller</code>)</p>
     <p><strong>AIRNIIAS</strong> is built with player privacy, transparency, and Google Play compliance first. This policy explains what data is processed when you play on Android (Google Play) or the web.</p>
 
@@ -73,7 +73,7 @@
     <h2>6. Secure Cloud Save, Chat History &amp; Retention</h2>
     <ul>
       <li>When you sign in with Google, your game progress (profile settings, stages, run history, coins, unlocks and purchase records) is backed up to an owner-only cloud record (<code>saves/{uid}</code>) in Google Firebase. Only you can read it.</li>
-      <li>Your email is not included in the cloud save. A one-way hash of it is used to enforce chat bans.</li>
+      <li>Your email is not included in the cloud save. One-way SHA-256 hashes of your email and device identifier (<code>emailHash</code> and <code>deviceHash</code>) are used solely for anti-abuse and chat ban enforcement.</li>
       <li>Cloud saves and chat messages are kept for <strong>up to 3 years</strong> after your last activity and are then deleted automatically.</li>
       <li>Chat is text and emoji only. Links are blocked. Players can block and report; repeated reports lead to a permanent chat ban.</li>
     </ul>
